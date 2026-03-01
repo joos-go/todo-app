@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "description": "Изучить Go",
+    "done": true
+  },
+  {
+    "id": 2,
+    "description": "Написать документацию",
+    "done": true
+  },
+  {
+    "id": 3,
+    "description": "Отправить на проверку",
+    "done": false
+  }
+]
